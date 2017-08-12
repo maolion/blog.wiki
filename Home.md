@@ -1,4 +1,4 @@
-# 狮子的博客 [maolion.com](http://maolion.com)
+# 狮子的博客 [maolion.com/blog](http://maolion.com/blog)
 
 [目录](./posts)
 
