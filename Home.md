@@ -1,6 +1,6 @@
 # 狮子的博客 [maolion.com/blog](http://maolion.com/blog)
 
-[目录](./posts)
+技能学习笔记 与 实践总结
 
 ## 关于这个仓库
 
